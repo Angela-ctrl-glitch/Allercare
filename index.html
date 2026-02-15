@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AllerCare Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    AllerCare – Allergy Detection & Care Platform
+</header>
+
+<div class="container">
+
+    <!-- Food Allergy -->
+    <div class="card" onclick="showModule('food')">
+        <i class="fas fa-utensils"></i>
+        <h3>Food Allergy</h3>
+        <p>Check food ingredients and products for potential allergens.</p>
+    </div>
+
+    <!-- Skincare Allergy -->
+    <div class="card" onclick="showModule('skincare')">
+        <i class="fas fa-pump-medical"></i>
+        <h3>Skincare Product Allergy</h3>
+        <p>Analyze skincare ingredients for allergy risks.</p>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="card" onclick="showModule('chat')">
+        <i class="fas fa-robot"></i>
+        <h3>AllerCare Assistant</h3>
+        <p>AI-powered assistant to guide allergy-related queries.</p>
+    </div>
+
+    <!-- Medicine Allergy -->
+    <div class="card" onclick="showModule('medicine')">
+        <i class="fas fa-pills"></i>
+        <h3>Medicine Allergy</h3>
+        <p>Check medicines for possible allergic reactions.</p>
+    </div>
+
+    <!-- Image Upload -->
+    <div class="card" onclick="showModule('image')">
+        <i class="fas fa-camera"></i>
+        <h3>Upload Allergy Image</h3>
+        <p>Upload an image of allergy symptoms for analysis.</p>
+    </div>
+
+</div>
+
+<!-- ================= MODULE SECTIONS ================= -->
+
+<!-- Food Allergy -->
+<div id="food" class="module">
+    <h3>Food Allergy Check</h3>
+    <textarea rows="4" placeholder="Enter food ingredients or product name"></textarea>
+    <button>Analyze Food</button>
+    <p class="note">
+        <i class="fas fa-info-circle"></i>
+        Results include risk level and care guidance.
+    </p>
+</div>
+
+<!-- Skincare Allergy -->
+<div id="skincare" class="module">
+    <h3>Skincare Product Allergy Check</h3>
+    <textarea rows="4" placeholder="Enter skincare product ingredients"></textarea>
+    <button>Analyze Skincare Product</button>
+    <p class="note">
+        <i class="fas fa-info-circle"></i>
+        AI-based analysis. Consult dermatologist if needed.
+    </p>
+</div>
+
+<!-- Chatbot -->
+<div id="chat" class="module">
+    <h3>AllerCare Assistant</h3>
+    <div class="chat-box"></div>
+    <input type="text" placeholder="Ask about allergies...">
+    <button>Send</button>
+</div>
+
+<!-- Medicine Allergy -->
+<div id="medicine" class="module">
+    <h3>Medicine Allergy Check</h3>
+    <textarea rows="4" placeholder="Enter medicine name or composition"></textarea>
+    <button>Analyze Medicine</button>
+    <p class="note">
+        <i class="fas fa-exclamation-triangle"></i>
+        Do not stop medicines without doctor advice.
+    </p>
+</div>
+
+<!-- Image Upload -->
+<div id="image" class="module">
+    <h3>Upload Allergy Image</h3>
+    <input type="file" accept="image/*">
+    <button>Analyze Image</button>
+    <p class="note">
+        <i class="fas fa-exclamation-triangle"></i>
+        AI analysis only. Seek medical help for severe symptoms.
+    </p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

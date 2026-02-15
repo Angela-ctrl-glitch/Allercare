@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Allergy Check</title>
+</head>
+<body>
+
+<h2>Food Allergy Checker</h2>
+
+<input type="text" id="ingredients" placeholder="Enter ingredients">
+<button onclick="checkFood()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function checkFood() {
+    const ingredients = document.getElementById("ingredients").value;
+
+    fetch("http://127.0.0.1:5000/predict_food", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ ingredients: ingredients })
+    })
+    .then(response => response.json())
+    .then(data => {
+        document.getElementById("result").innerText = data.result;
+    })
+    .catch(error => console.error("Error:", error));
+}
+</script>
+
+</body>
+</html>

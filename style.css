@@ -1,0 +1,208 @@
+/*
+ * --------------------------------
+ * 1. Base Styling and Typography
+ * --------------------------------
+ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --color-primary: #214E69; /* Deep Blue/Navy for reliability */
+    --color-accent: #77dd77; /* Soft Green for success/notes */
+    --color-background: #f8f9fc; /* Off-white for clean look */
+    --color-text: #333;
+    --color-light-text: #666;
+    --shadow-subtle: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-medium: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--color-background);
+    color: var(--color-text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: var(--color-primary);
+    color: white;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: var(--shadow-medium);
+}
+
+h2, h3 {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+/*
+ * --------------------------------
+ * 2. Form and Input Styling (General)
+ * --------------------------------
+ */
+
+input, textarea {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px; /* Increased padding */
+    border: 1px solid #ddd;
+    border-radius: 6px; /* Slightly rounded corners */
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--color-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(33, 78, 105, 0.1); /* Soft focus glow */
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #2a648b; /* Slightly darker hover */
+}
+
+/*
+ * --------------------------------
+ * 3. Auth Page Styling (Login/Register)
+ * --------------------------------
+ */
+
+.auth-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%); /* Soft gradient background */
+}
+
+.auth-box {
+    background: white;
+    padding: 30px 40px; /* More generous padding */
+    border-radius: 12px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: var(--shadow-medium);
+    text-align: center;
+}
+
+.auth-box h2 {
+    margin-bottom: 25px;
+}
+
+.auth-box p {
+    margin-top: 20px;
+    color: var(--color-light-text);
+}
+
+.auth-box a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+.auth-box a:hover {
+    text-decoration: underline;
+}
+
+/*
+ * --------------------------------
+ * 4. Dashboard (index.html) Styling
+ * --------------------------------
+ */
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Increased gap */
+    margin: 40px 20px;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    flex-basis: 300px; /* Set a default width for better layout */
+    text-align: center;
+    box-shadow: var(--shadow-subtle);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 1.4em;
+    color: var(--color-text);
+}
+
+.card p {
+    color: var(--color-light-text);
+    font-size: 0.9em;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Lift effect */
+    box-shadow: var(--shadow-medium); /* Deeper shadow on hover */
+}
+
+/* Icons within cards (optional, assuming you use Font Awesome) */
+.card i {
+    font-size: 2.5em;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+    display: block;
+}
+
+/*
+ * --------------------------------
+ * 5. Module Styling (Hidden Content)
+ * --------------------------------
+ */
+
+.module {
+    display: none;
+    background: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-medium);
+}
+
+.module h3 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.note {
+    padding: 15px;
+    margin-top: 25px;
+    border-left: 5px solid var(--color-accent);
+    background-color: #f0fff0; /* Very light background tint */
+    color: #4CAF50;
+    border-radius: 5px;
+}
+
+.chat-box {
+    min-height: 250px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: var(--color-background);
+    overflow-y: auto;
+}
